@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.kiwiproject</groupId>
         <artifactId>kiwi-parent</artifactId>
-        <version>3.0.46</version>
+        <version>3.0.47</version>
     </parent>
 
     <artifactId>dropwizard-postgres-leader-latch</artifactId>
@@ -30,13 +30,13 @@
     <properties>
 
         <!-- Versions for required dependencies -->
-        <postgres-leader-latch.version>0.2.0</postgres-leader-latch.version>
-        <kiwi.version>5.4.1</kiwi.version>
-        <kiwi-bom.version>3.3.6</kiwi-bom.version>
-        <metrics-healthchecks-severity.version>3.1.0</metrics-healthchecks-severity.version>
+        <postgres-leader-latch.version>0.2.1</postgres-leader-latch.version>
+        <kiwi.version>5.5.0</kiwi.version>
+        <kiwi-bom.version>3.3.7</kiwi-bom.version>
+        <metrics-healthchecks-severity.version>3.1.1</metrics-healthchecks-severity.version>
 
         <!-- Versions for test dependencies -->
-        <kiwi-test.version>4.3.0</kiwi-test.version>
+        <kiwi-test.version>4.4.0</kiwi-test.version>
 
         <!-- Sonar properties -->
         <sonar.projectKey>kiwiproject_dropwizard-postgres-leader-latch</sonar.projectKey>
